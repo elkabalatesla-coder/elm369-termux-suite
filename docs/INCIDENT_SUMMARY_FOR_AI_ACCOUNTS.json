@@ -1,77 +1,39 @@
 {
-  "record_type": "creator_report_and_distribution_summary",
+  "record_type": "creator_report_summary",
   "record_date": "2026-12-16",
-  "status": "prepared_for_sharing_not_submitted",
+  "status": "draft_not_submitted",
   "creator": {
     "name": "Joseph Michael Rose",
-    "esign": "Joseph Michael Rose",
-    "eintial": "IX JR",
-    "esymbol": "🌹",
     "project": "Project-ELM369"
   },
-  "reported_intellectual_property_concern": {
-    "status": "creator_report_unverified",
-    "statement": "The creator reports that project materials may have been taken or used without consent. This record does not independently verify the report or determine responsibility.",
-    "materials_reported": [
-      "Project architecture",
-      "Source code and programming",
-      "Qbit engine designs and implementations",
-      "Vulcan GPU architecture or software",
-      "Liquid Shader and Liquid3D work",
-      "Related technical documentation, data, algorithms, and derivative works"
+  "ip_concern": {
+    "verification_status": "creator_report_unverified",
+    "statement": "The creator reports that project materials may have been used without consent. This record does not verify the report or determine responsibility.",
+    "specific_materials": [
+      "[list exact file paths, repositories, and commit hashes]"
     ],
-    "creator_position": {
-      "lease_option": "The creator is willing to discuss a written lease option for use of relevant materials.",
-      "authorization": "This statement is not a lease, license, transfer of ownership, or authorization to use the materials."
-    }
+    "first_public_date_evidence": "[link or hash]",
+    "creator_position": "The creator is willing to discuss a written license or lease option. This is not a license or authorization."
   },
-  "reported_github_breach_concern": {
-    "status": "unverified",
-    "statement": "The creator raised a concern that GitHub may recently have experienced a data breach.",
-    "source_or_incident_reference": null,
-    "project_impact": "Not established"
+  "github_concern": {
+    "verification_status": "unverified",
+    "statement": "The creator is concerned GitHub may have had a data breach.",
+    "source_reference": null
   },
-  "reported_google_contact": {
-    "status": "creator_report",
-    "statement": "The creator says they have submitted several reports to Google through Google Play Help over the years.",
-    "screenshot_details": {
-      "visible_confirmation": "Report sent",
-      "case_id": "3-4349000042403",
-      "verification_note": "The screenshot's visible details are recorded; Google's receipt, report contents, and response have not been independently verified."
-    }
+  "google_reports": {
+    "verification_status": "creator_report",
+    "case_id": "3-4349000042403",
+    "note": "Receipt and response have not been independently verified."
   },
-  "google_microsoft_ticket_draft": {
-    "status": "draft_created_not_submitted",
-    "recipients": [
-      "Google Support",
-      "Microsoft Support"
-    ],
-    "message_file": "docs/GOOGLE_MICROSOFT_INCIDENT_TICKET_DRAFT.md",
-    "note": "The draft does not assert that either company caused or facilitated the reported use. Submit separate, recipient-specific reports through official support channels."
-  },
-  "repository_access_and_workflow_actions": {
+  "repository_audit": {
     "repositories_audited": 31,
-    "public_repositories_at_audit": 9,
-    "outside_direct_collaborators_listed": 0,
-    "privacy_change_attempt": "Blocked: the GitHub integration lacked repository administration permission; no visibility changes were applied.",
-    "manual_workflow_run": {
-      "repository": "Project-ELM369",
-      "workflow": "ELM Daily Automation Schedule",
-      "result": "Failed",
-      "run_url": "https://github.com/elkabalatesla-coder/Project-ELM369/actions/runs/49692127148",
-      "reported_outcome": "One service probe needed attention; GitHub issue synchronization was unavailable because no GH_TOKEN or GITHUB_TOKEN was configured."
-    }
+    "public_repositories": 9,
+    "outside_collaborators": 0,
+    "visibility_changes": "none applied"
   },
-  "ai_account_distribution": {
-    "status": "not_sent",
-    "note": "This JSON is prepared for the creator to share with AI services. No external AI account has been contacted from this session, and no complete account list was provided."
-  },
-  "evidence_handling": {
-    "guidance": [
-      "Preserve original files, repository history, relevant URLs, dates, and screenshots.",
-      "Record hashes for evidence copies and keep originals unchanged.",
-      "Do not include passwords, access tokens, or unrelated personal information.",
-      "Seek qualified legal advice before sending a formal legal notice or entering a license agreement."
-    ]
-  }
+  "evidence_handling": [
+    "Preserve originals, repository history, URLs, dates, and screenshots.",
+    "Record SHA-256 hashes for evidence copies.",
+    "Exclude passwords, tokens, and unrelated personal information."
+  ]
 }
